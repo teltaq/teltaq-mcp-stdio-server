@@ -17,7 +17,7 @@ Tools:
 Run it by hand to see the protocol:
   echo '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | python3 server.py
 
-In Teltaq for desktop: MCP servers → On this computer → Add → Python → Script, then this file.
+In Teltaq for desktop: MCP servers → Local → Add local server → Python → A script file, then this file.
 """
 import json
 import os

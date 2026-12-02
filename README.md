@@ -40,7 +40,7 @@ echo '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"add","argu
 
 ## Add it in Teltaq for desktop
 
-1. **MCP servers → On this computer → Add local server.**
+1. **MCP servers → Local → Add local server.**
 2. *How it runs*: **Python**. *Run*: **A script file**, then **Browse** to `server.py`.
 3. Optional: add a variable `API_KEY`, switch on **Secret**, save, then set its value in
    the server's detail view. Calling `env` with `name = API_KEY` shows it reached the
