@@ -1,6 +1,6 @@
 """A minimal MCP server over STDIO: a starter for local MCP servers in Teltaq for desktop.
 
-No dependencies: the Python standard library only, so it runs with any Python 3.9+. It speaks
+No dependencies: the Python standard library only, so it runs with any Python 3.10+. It speaks
 newline-delimited JSON-RPC on stdin / stdout, the MCP STDIO transport, and logs to stderr only.
 To make it yours, replace the tools in TOOLS and call(), and keep the loop in main() as it is.
 

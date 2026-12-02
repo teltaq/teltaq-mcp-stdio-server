@@ -5,7 +5,7 @@
 A minimal [MCP](https://modelcontextprotocol.io) server over **STDIO** for trying
 **local MCP servers** in [Teltaq for desktop](https://teltaq.com/docs/desktop/mcp):
 the app starts the server on your computer and your chats (local or cloud) can call
-its tools. One file, Python standard library only: any Python 3.9 or later,
+its tools. One file, Python standard library only: any Python 3.10 or later,
 nothing to install.
 
 Use it two ways:
@@ -27,7 +27,7 @@ Use it two ways:
 ## What you need
 
 - [Teltaq for desktop](https://teltaq.com/download) on Windows or macOS, and a Teltaq account on the **Pro** or **Team** plan (MCP servers).
-- Python 3.9 or later (`python3`; on Windows the `py` launcher works too).
+- Python 3.10 or later (`python3`; on Windows the `py` launcher works too).
 
 ## Try it by hand
 
